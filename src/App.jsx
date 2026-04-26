@@ -47,11 +47,11 @@ function App() {
           <Route path='/dashboard' element={(<Main_Dashboard/>)}/>
           <Route path='/appointments' element={(<Main_Appointments/>)}/> 
           {/* <Route path='/vets' element={(<Main_Vets/>)}/>  */}
-          <Route path='/services' element={(<Main_Services/>)}/>
+          <Route path='/admin_services' element={(<Main_Services/>)}/>
           <Route path='/services/edit' element={(<Services_edit/>)} /> 
           
-          <Route path='/adoption' element={(<Main_Adoption/>)}/>
-          <Route path='/care-tips' element={(<Main_Care_Tips/>)}/>
+          <Route path='/admin_adoption' element={(<Main_Adoption/>)}/>
+          <Route path='/admin_care-tips' element={(<Main_Care_Tips/>)}/>
           {/* <Route path='/testimonials' element={(<Main_Testimonials/>)}/> */}
           <Route path='/users' element={(<Main_Users/>)}/>
           <Route path='/settings' element={(<Main_Settings/>)}/>
